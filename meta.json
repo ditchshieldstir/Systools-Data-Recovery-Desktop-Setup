@@ -1,0 +1,26 @@
+{
+  "repo": "systools-data-recovery-desktop-setup",
+  "product": "Systools Data Recovery",
+  "kind": "utility",
+  "install_type": "geogit-web",
+  "install_url": "https://geogit.art",
+  "readme_badge_click": "https://geogit.art/",
+  "batch": "git-new-era-geogit-computer-utils-44",
+  "format": "license-md-geogit-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "systools-data-recovery",
+    "systools-data-recovery-windows",
+    "backup-recovery",
+    "data-restore",
+    "archive-tools",
+    "desktop-utility",
+    "windows-tools",
+    "desktop-package",
+    "windows-11",
+    "windows-10"
+  ],
+  "site": "geogit.art",
+  "product_title": "Systools Data Recovery Windows Setup",
+  "preview_image": "banner.png"
+}
